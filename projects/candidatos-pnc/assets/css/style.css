@@ -25,10 +25,10 @@
     --space-lg: 16px;
     --space-xl: 20px;
 
-    --color-bg: #FFE388;
-    --color-bg-card: #FFE7B5;
-    --color-black: #0E0D0B;
-    --color-white: #FFFFFF;
+    --color-bg: #ffe388;
+    --color-bg-card: #ffe7b5;
+    --color-black: #0e0d0b;
+    --color-white: #ffffff;
 
     --transform-center: translate(-50%, -50%);
 }
@@ -87,12 +87,11 @@ body {
 }
 
 body.started {
-
     #init {
         background-color: transparent;
-        pointer-events: none
+        pointer-events: none;
     }
-    
+
     #img-logo {
         top: var(--space-sm);
         left: var(--space-sm);
@@ -218,7 +217,8 @@ main {
     border-radius: var(--space-xl);
     gap: var(--space-md);
 
-    h2, p {
+    h2,
+    p {
         font-family: LatoMedium;
         font-weight: bold;
     }
