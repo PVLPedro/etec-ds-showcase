@@ -1,0 +1,11 @@
+/* Atividade 22: apenas o que é diferente do assets/css/style.css */
+
+.cartao,
+::placeholder,
+button {
+    letter-spacing: 0.7px;
+}
+
+.text p {
+    display: block;
+}

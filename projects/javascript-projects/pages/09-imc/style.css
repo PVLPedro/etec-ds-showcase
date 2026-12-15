@@ -1,0 +1,41 @@
+/* Atividade 9: apenas o que é diferente do assets/css/style.css */
+
+.cartao {
+    width: 350px;
+}
+
+.painel .aten0 {
+    color: #dbffb2;
+}
+
+.painel .aten1 {
+    color: #ffffb2;
+}
+
+.painel .aten2 {
+    color: #ffd7b2;
+}
+
+.painel .aten3 {
+    color: #ffc8b2;
+}
+
+.painel .aten4 {
+    color: #ffb2b2;
+}
+
+.atividade p {
+    text-align: center;
+}
+
+.atividade div {
+    gap: 5px;
+}
+
+.miniicon1 {
+    transform: translate(0);
+}
+
+.miniicon2 {
+    transform: rotate(-90deg);
+}

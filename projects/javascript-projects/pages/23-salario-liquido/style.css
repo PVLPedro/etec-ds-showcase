@@ -1,0 +1,27 @@
+/* Atividade 23: apenas o que é diferente do assets/css/style.css */
+
+.cartao {
+    width: 400px;
+}
+
+.cartao,
+::placeholder,
+button {
+    letter-spacing: 0.7px;
+}
+
+.atividade div input {
+    margin: 4px 0;
+    width: 60%;
+}
+
+#mi,
+#di {
+    width: 53%;
+}
+
+.atividade div p {
+    width: 7%;
+    text-align: center;
+    margin: auto 0;
+}

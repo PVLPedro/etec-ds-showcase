@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Atividade 23</title>
+        <link href="../../assets/css/style.css" rel="stylesheet" type="text/css" />
+        <link href="./style.css" rel="stylesheet" type="text/css" />
+    </head>
+    <body>
+        <div class="cg">
+            <nav>
+                <a href="../22-divisao/index.html"><img src="../../assets/images/previous.png" /> Atividade 22</a>
+                <span>|</span>
+                <a href="../../index.html">Central de atividades <img src="../../assets/images/home.png" /></a>
+                <span>|</span>
+                <a href="../24-viagem/index.html">Atividade 24 <img src="../../assets/images/next.png" /></a>
+            </nav>
+            <section class="cartao">
+                <div class="enunciado">
+                    <h3>Atividade 23</h3>
+                    <p>
+                        Faça um algoritmo que efetue o cálculo do salário líquido de um professor. As informações
+                        fornecidas serão: valor da aula por hora, número de aulas lecionadas no mês e percentual de
+                        desconto do INSS. Imprima na tela o salário líquido final.
+                    </p>
+                </div>
+                <div class="atividade">
+                    <p>Cálculo do salário líquido de um professor.</p>
+                    <div>
+                        <input type="number" id="mi" placeholder="Minutos por aula" />
+                        <p>min</p>
+                    </div>
+                    <div><input type="number" id="ha" placeholder="Valor da aula por hora" /></div>
+                    <div><input type="number" id="hv" placeholder="Quantidade de aulas no mês" /></div>
+                    <div>
+                        <input type="number" id="di" placeholder="Desconto do INSS" />
+                        <p>%</p>
+                    </div>
+                </div>
+                <div class="btt">
+                    <button onclick="calc()">Calcular</button>
+                </div>
+                <div class="text">
+                    <p id="result">O resultado será exibido aqui</p>
+                </div>
+            </section>
+        </div>
+        <script src="./script.js"></script>
+        <script src="../../assets/js/script.js"></script>
+    </body>
+</html>

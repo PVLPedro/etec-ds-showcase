@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Atividade 15</title>
+        <link href="../../assets/css/style.css" rel="stylesheet" type="text/css" />
+        <link href="./style.css" rel="stylesheet" type="text/css" />
+    </head>
+    <body>
+        <div class="cg">
+            <nav>
+                <a href="../14-troca-valores/index.html"><img src="../../assets/images/previous.png" /> Atividade 14</a>
+                <span>|</span>
+                <a href="../../index.html">Central de atividades <img src="../../assets/images/home.png" /></a>
+                <span>|</span>
+                <a href="../16-triangulos/index.html">Atividade 16 <img src="../../assets/images/next.png" /></a>
+            </nav>
+            <section class="cartao">
+                <div class="enunciado">
+                    <h3>Atividade 15</h3>
+                    <p>
+                        Faça um algoritmo que leia o ano em que uma pessoa nasceu, imprima na tela quantos anos, meses e
+                        dias essa pessoa já viveu.
+                    </p>
+                </div>
+                <div class="atividade">
+                    <p>Insira sua data de nascimento e a data atual.</p>
+                    <div>
+                        <input type="number" id="dia" placeholder="Insira seu dia" max="31" />
+                        <input type="number" id="diaa" placeholder="Insira o dia atual" max="31" />
+                    </div>
+                    <div>
+                        <input type="number" id="mes" placeholder="Insira seu mês" max="12" />
+                        <input type="number" id="mesa" placeholder="Insira o mês atual" max="12" />
+                    </div>
+                    <div>
+                        <input type="number" id="ano" placeholder="Insira seu ano" />
+                        <input type="number" id="anoa" placeholder="Insira o ano atual" />
+                    </div>
+                </div>
+                <div class="btt">
+                    <button onclick="calc()">Calcular</button>
+                </div>
+                <div class="text">
+                    <p id="result">O resultado será exibido aqui</p>
+                    <p id="resultvirgula"></p>
+                    <p id="result2"></p>
+                    <p id="resultvirgula2"></p>
+                    <p id="result3"></p>
+                    <p id="resultvirgula3"></p>
+                </div>
+            </section>
+        </div>
+        <script src="./script.js"></script>
+        <script src="../../assets/js/script.js"></script>
+    </body>
+</html>

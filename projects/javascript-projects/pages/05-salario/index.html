@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Atividade 5</title>
+        <link href="../../assets/css/style.css" rel="stylesheet" type="text/css" />
+        <link href="./style.css" rel="stylesheet" type="text/css" />
+    </head>
+    <body>
+        <div class="cg">
+            <nav>
+                <a href="../04-vizinhos/index.html"><img src="../../assets/images/previous.png" /> Atividade 4</a>
+                <span>|</span>
+                <a href="../../index.html">Central de atividades <img src="../../assets/images/home.png" /></a>
+                <span>|</span>
+                <a href="../06-reajuste/index.html">Atividade 6 <img src="../../assets/images/next.png" /></a>
+            </nav>
+            <section class="cartao">
+                <div class="enunciado">
+                    <h3>Atividade 5</h3>
+                    <p>
+                        Faça um algoritmo que leia o valor do salário mínimo e o valor do salário de um usuário, calcule
+                        quantos salários mínimos esse usuário ganha e imprima na tela o resultado. (Base para o salário
+                        mínimo R$ 1.293,20).
+                    </p>
+                </div>
+                <div class="atividade">
+                    <p>Insira seu salário e será calculado a quantos salários mínimos equivale.</p>
+                    <input type="number" id="sal" placeholder="Insira um valor" />
+                </div>
+                <div class="btt">
+                    <button onclick="calc()">Calcular</button>
+                </div>
+                <div class="text">
+                    <p id="result">O resultado será exibido aqui</p>
+                </div>
+            </section>
+        </div>
+        <script src="./script.js"></script>
+        <script src="../../assets/js/script.js"></script>
+    </body>
+</html>

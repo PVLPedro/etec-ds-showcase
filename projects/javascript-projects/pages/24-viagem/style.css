@@ -1,0 +1,46 @@
+/* Atividade 24: apenas o que é diferente do assets/css/style.css */
+
+nav {
+    width: 400px;
+}
+
+.cartao {
+    width: 400px;
+}
+
+.cartao,
+::placeholder,
+button {
+    letter-spacing: 0.7px;
+}
+
+.imagem img {
+    height: 24px;
+    width: 24px;
+}
+
+.painel {
+    width: 250px;
+    border-color: #ff7227;
+    color: #ffc09f;
+}
+
+.atividade div input {
+    margin: 4px 0;
+    width: 60%;
+}
+
+#mi,
+#di {
+    width: 50%;
+}
+
+.atividade div p {
+    width: 10%;
+    text-align: center;
+    margin: auto 0;
+}
+
+.text p {
+    display: block;
+}

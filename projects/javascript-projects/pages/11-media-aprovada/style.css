@@ -1,0 +1,9 @@
+/* Atividade 11: apenas o que é diferente do assets/css/style.css */
+
+.cartao {
+    width: 430px;
+}
+
+.atividade div input {
+    margin: 4px auto;
+}

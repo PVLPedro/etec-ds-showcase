@@ -1,0 +1,17 @@
+/* Atividade 19: apenas o que é diferente do assets/css/style.css */
+
+.cartao {
+    width: 600px;
+}
+
+.text {
+    text-align: left;
+}
+
+.text p {
+    display: block;
+}
+
+#button.hidden {
+    display: none;
+}

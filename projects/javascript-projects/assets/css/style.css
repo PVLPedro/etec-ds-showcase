@@ -1,0 +1,287 @@
+@font-face {
+    font-family: oriole;
+    src: url(../fonts/Oriole-Regular.ttf);
+}
+
+:root {
+    --color-bg: #2c2c2c;
+    --color-bg-darker: #202020;
+    --color-text: #ffffff;
+    --color-border: #6d6d6d;
+    --font: oriole, sans-serif;
+    --transition: 0.7s;
+}
+
+.apresentation {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -100%);
+}
+
+.apresentation h1,
+.apresentation h3 {
+    margin: 4px;
+}
+
+.atividades {
+    display: flex;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    width: 800px;
+    height: 300px;
+    background-color: var(--color-bg-darker);
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 2px solid var(--color-text);
+}
+
+.collection {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: var(--color-bg-darker);
+    overflow-y: scroll;
+}
+
+.collection::-webkit-scrollbar {
+    background-color: var(--color-bg);
+    border-radius: 8px;
+    width: 10px;
+}
+
+.collection::-webkit-scrollbar-thumb {
+    background-color: var(--color-text);
+    border-radius: 8px;
+    border: 3px solid;
+}
+
+.att {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    width: 220px;
+    padding: 5px;
+    border: 2px solid var(--color-text);
+    border-radius: 8px;
+    background-color: var(--color-bg);
+    text-align: center;
+    transition: 0.2s;
+}
+
+.att:hover {
+    background-color: #4d4d4d;
+}
+
+.att a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+
+/* Base */
+
+html,
+body,
+div,
+nav,
+main {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+html {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font);
+}
+
+html,
+body,
+main,
+.cg {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: normal;
+    text-align: center;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    height: 20px;
+    transform: translateY(20%);
+}
+
+/* Menu superior das atividades */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: var(--color-bg-darker);
+    width: 600px;
+    padding: 20px;
+    margin: 0 auto;
+    border-radius: 0 0 20px 20px;
+}
+
+nav a {
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--color-bg);
+    border-radius: 10px;
+}
+
+/* Cartão da atividade (enunciado + campos + resultado) */
+
+.cartao {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid var(--color-border);
+    transition: transform var(--transition);
+}
+
+.enunciado {
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--color-border);
+}
+
+.enunciado p,
+.atividade p {
+    font-size: 14px;
+}
+
+.atividade {
+    margin: 20px 0;
+}
+
+/* Linha com mais de um elemento lado a lado (campo + unidade, dois campos...) */
+.atividade div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.atividade div input {
+    margin: 8px 0;
+}
+
+/* Formulário */
+
+input {
+    padding: 8px;
+    border-radius: 8px;
+    border: 2px solid var(--color-bg-darker);
+    margin: 8px auto;
+    display: block;
+}
+
+select {
+    font-family: var(--font);
+    color: var(--color-bg-darker);
+    margin: 8px auto;
+    display: flex;
+    border: 0;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+::placeholder,
+button {
+    font-family: var(--font);
+}
+
+.btt {
+    margin: 20px auto;
+}
+
+button {
+    display: flex;
+    padding: 8px;
+    background-color: var(--color-bg-darker);
+    border-radius: 8px;
+    margin: 0 auto;
+    border: 2px solid var(--color-text);
+    color: var(--color-text);
+}
+
+button:hover {
+    background-color: var(--color-bg);
+}
+
+/* Resultado */
+
+.text {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.text p {
+    display: inline;
+    margin: 0 auto;
+}
+
+/* Painel lateral que abre ao clicar no ícone do cartão (atividades 9, 12 e 24).
+   O script (assets/js/script.js) só alterna a classe .exp no cartão; o resto é aqui.
+   O .painel precisa vir DEPOIS do .cartao no HTML por causa do seletor "~". */
+
+.imagem {
+    position: absolute;
+    cursor: pointer;
+}
+
+.imagem img {
+    transition: transform var(--transition);
+}
+
+.painel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-200%, -50%);
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid var(--color-border);
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.cartao.exp {
+    transform: translate(0, -50%);
+}
+
+.cartao.exp ~ .painel {
+    opacity: 1;
+    transform: translate(-100%, -50%);
+}
+
+.cartao.exp .seta {
+    transform: translateY(20%) rotate(180deg);
+}
