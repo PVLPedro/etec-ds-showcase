@@ -1,0 +1,365 @@
+@font-face {
+    font-family: CovesBold;
+    src: url(../fonts/coves-bold.otf);
+}
+@font-face {
+    font-family: CovesLight;
+    src: url(../fonts/coves-light.otf);
+}
+@font-face {
+    font-family: Agus-Sans;
+    src: url(../fonts/agus-sans.otf);
+}
+@font-face {
+    font-family: Cinzel;
+    src: url(../fonts/cinzel-bold.otf);
+}
+@font-face {
+    font-family: Fragmentcore;
+    src: url(../fonts/fragmentcore.otf);
+}
+@font-face {
+    font-family: FuturaL;
+    src: url(../fonts/futura-light.otf);
+}
+
+:root {
+    --space-3xs: 4px;
+    --space-2xs: 8px;
+    --space-xs: 12px;
+    --space-sm: 16px;
+    --space-md: 20px;
+    --space-lg: 24px;
+    --space-xl: 28px;
+    --space-2xl: 32px;
+    --space-3xl: 36px;
+
+    --color-bg: #dcdcdc;
+    --color-bg-secondary: #ffffff;
+    --color-alt: #a5a5a5;
+    --color-text: #000000;
+    --color-black: #000000;
+    --color-white: #ffffff;
+    --color-confirm: #80b34d;
+    --color-confirm-hover: #99c270;
+    --color-cancel: #b34d4d;
+    --color-cancel-hover: #c27070;
+
+    --transparent: #0000002f;
+
+    --transform-center: translate(-50%, -50%);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+}
+
+h1,
+h2,
+p {
+    margin: 24px 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body.dark {
+    --color-bg: #191919;
+    --color-bg-secondary: #000000;
+    --color-text: #ffffff;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: CovesBold;
+    line-height: 27px;
+    transition: 0.5s;
+    display: flex;
+    justify-content: center;
+}
+
+/*Menu*/
+
+nav {
+    text-align: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    display: flex;
+    padding: var(--space-sm) var(--space-xs);
+    width: 100%;
+    position: absolute;
+    background-color: var(--color-bg-secondary);
+    transition: 0.5s;
+}
+
+.buttons {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: var(--space-sm);
+    transition: 0.5s;
+}
+
+.button {
+    display: flex;
+    cursor: pointer;
+    font-family: CovesBold;
+    transition: 0.5s;
+    padding: 0 var(--space-2xs);
+    background: none;
+    border: none;
+    font-size: large;
+    cursor: pointer;
+    transition: 0.5s;
+    border-bottom: 2px solid transparent;
+    color: inherit;
+}
+
+.button:hover {
+    animation: twinkle 0.5s infinite alternate-reverse;
+    padding: 0 var(--space-md);
+    padding-bottom: var(--space-2xs);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.img-logo {
+    width: 100px;
+    margin-left: var(--space-lg);
+    margin-top: 10px;
+    transition: 0.5s;
+}
+
+.toggle-theme {
+    margin-left: 10px;
+    width: var(--space-2xl);
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+body:not(.dark) {
+    .img-logo:nth-child(1) {
+        display: none;
+    }
+    .toggle-theme:nth-child(3) {
+        display: none;
+    }
+}
+
+body.dark {
+    .img-logo:nth-child(2) {
+        display: none;
+    }
+    .toggle-theme:nth-child(4) {
+        display: none;
+    }
+}
+
+@keyframes twinkle {
+    from {
+        color: var(--color-text);
+        border-bottom: 2px solid var(--color-text);
+    }
+    to {
+        color: var(--color-alt);
+        border-bottom: 2px solid var(--color-alt);
+    }
+}
+
+/*Conteúdo*/
+
+.content {
+    width: 100%;
+    max-width: 920px;
+    margin: 120px auto;
+    background-color: var(--transparent);
+    border-radius: 5px;
+    padding: var(--space-lg);
+    display: none;
+    font-weight: 200;
+    transition: 0.5s;
+    font-size: 20px;
+    word-spacing: 2px;
+    letter-spacing: -1px;
+    text-align: justify;
+}
+
+.content.is-active {
+    display: block;
+}
+
+/*Subconteúdo: Imagem 1*/
+
+.content-img {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-lg);
+}
+
+.description {
+    margin: 0 var(--space-lg);
+    font-style: italic;
+    font-family: FuturaL;
+    line-height: var(--space-lg);
+    flex: 1 1;
+    min-width: 360px;
+    font-size: medium;
+    letter-spacing: normal;
+    word-spacing: normal;
+}
+
+.content-img img {
+    margin-left: var(--space-lg);
+    max-width: 360px;
+}
+
+/*Link para o Formulário*/
+
+.choices {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.choice {
+    font-family: FuturaL;
+    text-decoration: none;
+    color: var(--color-white);
+    border-radius: var(--space-lg);
+    padding: var(--space-xs);
+    border: 0;
+    font-size: inherit;
+    transition: 0.3s;
+    width: 80px;
+    text-align: center;
+}
+
+.choice:first-child {
+    background-color: var(--color-confirm);
+    :hover {
+        background-color: var(--color-confirm-hover);
+    }
+}
+
+.choice:last-child {
+    background-color: var(--color-cancel);
+    :hover {
+        background-color: var(--color-cancel-hover);
+    }
+}
+
+/* Formulário */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+    padding: var(--space-lg);
+    border: 2px solid var(--color-alt);
+    border-radius: var(--space-xs);
+}
+
+form p {
+    padding: 0;
+    margin: 0;
+}
+
+form > div {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2xs);
+}
+
+form > div,
+form > span {
+    margin-bottom: var(--space-sm);
+}
+
+form > div > span {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: var(--space-xs);
+}
+
+form > div > ul {
+    list-style-position: inside;
+}
+
+form input[type='text'],
+form input[type='number'],
+form input[type='email'],
+form input[type='date'],
+form textarea,
+form select {
+    border: 2px solid var(--color-alt);
+    border-radius: var(--space-2xs);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    padding: var(--space-xs);
+    outline: none;
+    font-family: inherit;
+    font-size: large;
+}
+
+form textarea {
+    resize: none;
+    width: 100%;
+    height: calc(4 * var(--space-lg));
+}
+
+form input[type='checkbox'],
+form input[type='radio'] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: var(--space-lg);
+    height: var(--space-lg);
+    border: 2px solid var(--color-alt);
+    background-color: var(--color-bg);
+    display: grid;
+    place-content: center;
+    transition: 0.15s ease;
+}
+
+form input[type='radio'] {
+    border-radius: 50%;
+}
+
+form input[type='checkbox'] {
+    border-radius: 4px;
+}
+
+form input:checked {
+    background-color: var(--color-alt);
+}
+
+form .form-buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-lg);
+    button {
+        flex: 1 1;
+        background-color: var(--color-alt);
+        border: 0;
+        font-family: inherit;
+        font-size: inherit;
+        padding: var(--space-sm);
+        border-radius: var(--space-xs);
+    }
+}
