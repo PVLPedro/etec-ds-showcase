@@ -1,32 +1,48 @@
-let calc = document.getElementById('calc');
-let back = document.getElementById('back');
-let r = document.getElementById('result');
-let text = document.getElementById('text');
+const button = document.getElementById('button');
+const text = document.getElementById('text');
+const input = document.getElementById('input');
+
+button.addEventListener('click', calc);
 
 function calc() {
-    let r = document.getElementById('result');
-    calc.style.display = 'none';
-    back.style.display = 'block';
-
-    r.innerText = '';
-
-    let t1 = +document.getElementById('av').value;
-    let v1 = t1;
-    let i = 0;
-
-    while (i < 10) {
-        console.log(t1);
-        i++;
-        if (i == 10) {
-            r.insertAdjacentText('beforebegin', v1 + 'x' + i + '=' + t1);
-            r = 0;
-        }
-        r.insertAdjacentText('beforebegin', v1 + 'x' + i + '=' + t1 + ' / ');
-        t1 = t1 + v1;
+    if (!input.value) {
+        result.innerText = 'Insira um número primeiro.';
+        return;
     }
+    result.innerText = '';
+
+    let value = Number(input.value),
+        maxOfTable = 10;
+
+    const items = getTableItems(value, maxOfTable);
+    const tableElement = createTableTemplate(items, value);
+    renderTable(tableElement);
 }
-function back() {
-    calc.style.display = 'block';
-    back.style.display = 'none';
-    text.innerHTML = "<p><p id='result'>O resultado será exibido aqui</p></p>";
+
+function getTableItems(value, maxOfTable) {
+    const items = [];
+
+    for (let i = 0; i <= maxOfTable; i++) {
+        items.push(value * i);
+    }
+
+    return items;
+}
+
+function createTableTemplate(items, tableNum) {
+    const div = document.createElement('div');
+    div.classList.add('table');
+
+    items.forEach((result, index) => {
+        const span = document.createElement('span');
+        span.classList.add('items');
+        span.textContent = `${tableNum} * ${index} = ${result}`;
+        div.appendChild(span);
+    });
+
+    return div;
+}
+
+function renderTable(content) {
+    text.replaceChildren(content);
 }

@@ -2,6 +2,7 @@ const invert = document.getElementById('invert');
 const description = document.getElementById('description');
 const result = document.getElementById('result');
 const input = document.getElementById('input');
+const button = document.getElementById('button');
 
 let conversion = document.body.dataset.conversion || 'FahrenheitToCelsius';
 
@@ -19,6 +20,8 @@ function update() {
         description.innerText = 'Insira uma temperatura em Fahrenheit e essa será convertida para Celsius.';
     }
 }
+
+button.addEventListener('click', calc);
 
 function calc() {
     if (!input.value) {

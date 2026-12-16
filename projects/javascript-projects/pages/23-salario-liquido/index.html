@@ -17,35 +17,37 @@
                 <span>|</span>
                 <a href="../24-viagem/index.html">Atividade 24 <img src="../../assets/images/next.png" /></a>
             </nav>
-            <section class="cartao">
-                <div class="enunciado">
-                    <h3>Atividade 23</h3>
-                    <p>
-                        Faça um algoritmo que efetue o cálculo do salário líquido de um professor. As informações
-                        fornecidas serão: valor da aula por hora, número de aulas lecionadas no mês e percentual de
-                        desconto do INSS. Imprima na tela o salário líquido final.
-                    </p>
-                </div>
-                <div class="atividade">
-                    <p>Cálculo do salário líquido de um professor.</p>
-                    <div>
-                        <input type="number" id="mi" placeholder="Minutos por aula" />
-                        <p>min</p>
+            <main>
+                <section class="cartao">
+                    <div class="enunciado">
+                        <h3>Atividade 23</h3>
+                        <p>
+                            Faça um algoritmo que efetue o cálculo do salário líquido de um professor. As informações
+                            fornecidas serão: valor da aula por hora, número de aulas lecionadas no mês e percentual de
+                            desconto do INSS. Imprima na tela o salário líquido final.
+                        </p>
                     </div>
-                    <div><input type="number" id="ha" placeholder="Valor da aula por hora" /></div>
-                    <div><input type="number" id="hv" placeholder="Quantidade de aulas no mês" /></div>
-                    <div>
-                        <input type="number" id="di" placeholder="Desconto do INSS" />
-                        <p>%</p>
+                    <div class="atividade">
+                        <p>Cálculo do salário líquido de um professor.</p>
+                        <div>
+                            <input type="number" id="minutesPerClass" placeholder="Minutos por aula" />
+                            <p>min</p>
+                        </div>
+                        <div><input type="number" id="hourClassValue" placeholder="Valor da aula por hora" /></div>
+                        <div><input type="number" id="classesPerDay" placeholder="Quantidade de aulas no mês" /></div>
+                        <div>
+                            <input type="number" id="inssDiscount" placeholder="Desconto do INSS" />
+                            <p>%</p>
+                        </div>
                     </div>
-                </div>
-                <div class="btt">
-                    <button onclick="calc()">Calcular</button>
-                </div>
-                <div class="text">
-                    <p id="result">O resultado será exibido aqui</p>
-                </div>
-            </section>
+                    <div class="btt">
+                        <button id="button">Calcular</button>
+                    </div>
+                    <div class="text">
+                        <p id="result">O resultado será exibido aqui</p>
+                    </div>
+                </section>
+            </main>
         </div>
         <script src="./script.js"></script>
         <script src="../../assets/js/script.js"></script>

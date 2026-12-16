@@ -1,5 +1,24 @@
-/* Atividade 20: apenas o que é diferente do assets/css/style.css */
+@import url(../../assets/css/tokens.css);
 
-#recalc {
-    display: none;
+.cartao {
+    width: 720px;
+    max-height: 700px;
+    overflow-y: auto;
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.table {
+    min-width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    border: 2px solid var(--color-border);
+    padding: 12px;
+    border-radius: 24px;
 }

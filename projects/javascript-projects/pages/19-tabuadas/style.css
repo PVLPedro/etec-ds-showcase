@@ -1,15 +1,27 @@
-/* Atividade 19: apenas o que é diferente do assets/css/style.css */
+@import url(../../assets/css/tokens.css);
 
 .cartao {
-    width: 600px;
+    width: 720px;
+    max-height: 700px;
+    overflow-y: auto;
 }
 
 .text {
-    text-align: left;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
-.text p {
-    display: block;
+.table {
+    min-width: 100px;
+    flex: 1 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    border: 2px solid var(--color-border);
+    padding: 12px;
+    border-radius: 24px;
 }
 
 #button.hidden {

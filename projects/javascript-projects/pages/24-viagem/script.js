@@ -1,16 +1,21 @@
+const result = document.getElementById('result');
+const button = document.getElementById('button');
+const timeInput = document.getElementById('tempo');
+const distanceInput = document.getElementById('dista');
+
+button.addEventListener('click', calc);
+
 function calc() {
-    let te = +document.getElementById('tempo').value;
-    let di = +document.getElementById('dista').value;
+    let time = Number(timeInput.value);
+    let distance = Number(distanceInput.value);
+    let consumption = 12;
 
-    let r = document.getElementById('result');
-    let r2 = document.getElementById('result2');
+    let averageSpeed = (distance / time).toFixed(1);
+    let liters = (distance / consumption).toFixed(1);
 
-    let vm = di / te;
-    let li = di / 12;
-    if (te == 0 || di == 0) {
-        r.innerText = 'Valores inválidos';
+    if (time === 0 || distance === 0) {
+        result.innerText = 'Valores inválidos';
     } else {
-        r.innerText = 'A velocidade média da viagem é ' + vm.toFixed(2) + 'km/h';
-        r2.innerText = 'A quantidade de gasolina gasta foi de ' + li.toFixed(2) + ' litros';
+        result.innerText = `A velocidade média da viagem é ${averageSpeed} km/h e a quantidade de gasolina gasta foi de ${liters} litros`;
     }
 }

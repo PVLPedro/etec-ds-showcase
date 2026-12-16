@@ -1,15 +1,21 @@
+const result = document.getElementById('result');
+const button = document.getElementById('button');
+
+button.addEventListener('click', calc);
+
 function calc() {
-    let francisco = 1.5;
-    let sara = 1.1;
-    let anos = 0;
+    let height = {
+        francisco: 150,
+        sara: 110,
+    };
 
-    while (francisco >= sara) {
-        francisco += 0.02;
-        sara += 0.03;
-        anos++;
+    let years = 0;
+
+    while (height.francisco >= height.sara) {
+        height.francisco += 2;
+        height.sara += 3;
+        years++;
     }
-    console.log(`Serão necessários ${anos} anos para que Sara seja maior que Francisco.`);
 
-    let r = document.getElementById('result');
-    r.innerText = 'Sara passará Francisco em ' + anos;
+    result.innerText = `Sara passará Francisco em ${years} anos`;
 }

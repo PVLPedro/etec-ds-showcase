@@ -1,13 +1,21 @@
+const result = document.getElementById('result');
+const button = document.getElementById('button');
+const minutesPerClassInput = document.getElementById('minutesPerClass');
+const hourClassValueInput = document.getElementById('hourClassValue');
+const classesPerDayInput = document.getElementById('classesPerDay');
+const inssDiscountInput = document.getElementById('inssDiscount');
+
+button.addEventListener('click', calc);
+
 function calc() {
-    let mi = +document.getElementById('mi').value;
-    let ha = +document.getElementById('ha').value;
-    let hv = +document.getElementById('hv').value;
-    let di = +document.getElementById('di').value;
+    const minutesPerClass = Number(minutesPerClassInput.value);
+    const hourClassValue = Number(hourClassValueInput.value);
+    const classesPerDay = Number(classesPerDayInput.value);
+    const inssDiscount = Number(inssDiscountInput.value);
 
-    let r = document.getElementById('result');
+    const hoursPerClass = minutesPerClass / 60;
+    const grossWage = hoursPerClass * hourClassValue * classesPerDay;
+    const netWage = grossWage * (1 - inssDiscount / 100);
 
-    mi = mi / 60;
-    let sl = mi.toFixed(2) * ha * hv - mi.toFixed(2) * ha * hv * (di * 0.01);
-
-    r.innerText = 'O seu salário líquido é ' + sl;
+    result.innerText = `O seu salário líquido é R$ ${netWage.toFixed(2).replace('.', ',')}`;
 }

@@ -1,15 +1,8 @@
+@import url(./tokens.css);
+
 @font-face {
     font-family: oriole;
     src: url(../fonts/Oriole-Regular.ttf);
-}
-
-:root {
-    --color-bg: #2c2c2c;
-    --color-bg-darker: #202020;
-    --color-text: #ffffff;
-    --color-border: #6d6d6d;
-    --font: oriole, sans-serif;
-    --transition: 0.7s;
 }
 
 .apresentation {
@@ -107,11 +100,8 @@ html {
 
 html,
 body,
-main,
 .cg {
-    height: 100vh;
-    width: 100vw;
-    overflow: hidden;
+    height: 100dvh;
 }
 
 h1,
@@ -220,6 +210,9 @@ button {
 
 .btt {
     margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
 }
 
 button {
@@ -227,7 +220,6 @@ button {
     padding: 8px;
     background-color: var(--color-bg-darker);
     border-radius: 8px;
-    margin: 0 auto;
     border: 2px solid var(--color-text);
     color: var(--color-text);
 }

@@ -1,11 +1,15 @@
-function calc() {
-    let dvd = +document.getElementById('av').value;
-    let dvs = +document.getElementById('bv').value;
-    let quo = dvd / dvs;
-    let res = dvd % dvs;
+const result = document.getElementById('result');
+const button = document.getElementById('button');
+const dividendInput = document.getElementById('dividend');
+const divisorInput = document.getElementById('divisor');
 
-    let r = document.getElementById('result');
-    let r2 = document.getElementById('result2');
-    r.innerText = 'O quociente é ' + Math.floor(quo);
-    r2.innerText = 'O resto é ' + res;
+button.addEventListener('click', calc);
+
+function calc() {
+    let dividend = Number(dividendInput.value),
+        divisor = Number(divisorInput.value),
+        quotient = dividend / divisor,
+        remainder = dividend % divisor;
+
+    result.innerText = `O Quociente é ${Math.floor(quotient)} e o Resto é ${remainder}`;
 }
