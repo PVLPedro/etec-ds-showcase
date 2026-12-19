@@ -6,7 +6,6 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Atividade 6</title>
         <link href="../../assets/css/style.css" rel="stylesheet" type="text/css" />
-        <link href="./style.css" rel="stylesheet" type="text/css" />
     </head>
     <body>
         <div class="cg">
@@ -17,23 +16,25 @@
                 <span>|</span>
                 <a href="../07-boolean/index.html">Atividade 7 <img src="../../assets/images/next.png" /></a>
             </nav>
-            <section class="cartao">
-                <div class="enunciado">
-                    <h3>Atividade 6</h3>
-                    <p>Faça um algoritmo que leia um valor qualquer e imprima na tela com um reajuste de 5%.</p>
-                </div>
-                <div class="atividade">
-                    <p>Insira um valor e será calculado um reajuste de 5%.</p>
-                    <input type="number" id="av" placeholder="Insira um valor" />
-                </div>
-                <div class="btt">
-                    <button onclick="calc()">Calcular</button>
-                </div>
-                <div class="text">
-                    <p id="result">O resultado será exibido aqui</p>
-                    <p id="result2"></p>
-                </div>
-            </section>
+            <main>
+                <section class="card">
+                    <div class="statement">
+                        <h3>Atividade 6</h3>
+                        <p>Faça um algoritmo que leia um valor qualquer e imprima na tela com um reajuste de 5%.</p>
+                    </div>
+                    <div class="activity">
+                        <p>Insira um valor e será calculado um reajuste de 5%.</p>
+                        <input type="number" id="value" placeholder="Insira um valor" />
+                    </div>
+                    <div class="btt">
+                        <button id="button">Calcular</button>
+                    </div>
+                    <div class="text">
+                        <p id="result">O resultado será exibido aqui</p>
+                        <p id="result2"></p>
+                    </div>
+                </section>
+            </main>
         </div>
         <script src="./script.js"></script>
         <script src="../../assets/js/script.js"></script>

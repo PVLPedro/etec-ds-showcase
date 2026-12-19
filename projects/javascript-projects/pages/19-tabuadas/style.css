@@ -1,6 +1,6 @@
 @import url(../../assets/css/tokens.css);
 
-.cartao {
+.card {
     width: 720px;
     max-height: 700px;
     overflow-y: auto;

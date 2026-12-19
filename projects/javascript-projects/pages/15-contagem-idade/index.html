@@ -17,39 +17,26 @@
                 <span>|</span>
                 <a href="../16-triangulos/index.html">Atividade 16 <img src="../../assets/images/next.png" /></a>
             </nav>
-            <section class="cartao">
-                <div class="enunciado">
+            <section class="card">
+                <div class="statement">
                     <h3>Atividade 15</h3>
                     <p>
                         Faça um algoritmo que leia o ano em que uma pessoa nasceu, imprima na tela quantos anos, meses e
                         dias essa pessoa já viveu.
                     </p>
                 </div>
-                <div class="atividade">
-                    <p>Insira sua data de nascimento e a data atual.</p>
+                <div class="activity">
+                    <p>Insira sua data de nascimento.</p>
+                    <p id="text">Dia de hoje:</p>
                     <div>
-                        <input type="number" id="dia" placeholder="Insira seu dia" max="31" />
-                        <input type="number" id="diaa" placeholder="Insira o dia atual" max="31" />
-                    </div>
-                    <div>
-                        <input type="number" id="mes" placeholder="Insira seu mês" max="12" />
-                        <input type="number" id="mesa" placeholder="Insira o mês atual" max="12" />
-                    </div>
-                    <div>
-                        <input type="number" id="ano" placeholder="Insira seu ano" />
-                        <input type="number" id="anoa" placeholder="Insira o ano atual" />
+                        <input type="date" id="date" />
                     </div>
                 </div>
                 <div class="btt">
-                    <button onclick="calc()">Calcular</button>
+                    <button id="button">Calcular</button>
                 </div>
                 <div class="text">
                     <p id="result">O resultado será exibido aqui</p>
-                    <p id="resultvirgula"></p>
-                    <p id="result2"></p>
-                    <p id="resultvirgula2"></p>
-                    <p id="result3"></p>
-                    <p id="resultvirgula3"></p>
                 </div>
             </section>
         </div>

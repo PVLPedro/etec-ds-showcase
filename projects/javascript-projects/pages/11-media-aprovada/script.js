@@ -1,22 +1,25 @@
+const button = document.getElementById('button');
+const result = document.getElementById('result');
+const nameInput = document.getElementById('name');
+const gradeInputs = document.querySelectorAll('.grade');
+
+button.addEventListener('click', calc);
+
 function calc() {
-    let name = document.getElementById('name').value;
-    let na = +document.getElementById('na').value;
-    let nb = +document.getElementById('nb').value;
-    let nc = +document.getElementById('nc').value;
-    let nd = +document.getElementById('nd').value;
+    let name = nameInput.value;
+    let grades = [];
+    let passingGrade = 7;
 
-    let r = document.getElementById('result');
-    let si = document.getElementById('resultsi');
+    gradeInputs.forEach((grade) => {
+        if (grade.value) grades.push(Number(grade?.value));
+    });
 
-    let me = (na + nb + nc + nd) / 4;
-
-    r.innerText = 'A média do aluno é ' + me + ', a situação do aluno ' + name + ' é: ';
-
-    if (me >= 7) {
-        si.innerText = 'Aprovado';
-        si.style.color = '#dbffb2';
-    } else {
-        si.innerText = 'Reprovado';
-        si.style.color = '#ffc8b2';
+    if (!name || grades.length < 4) {
+        result.innerText = 'Insira valores válidos.';
+        return;
     }
+
+    let average = grades.reduce((acc, value) => acc + value, 0) / grades.length;
+
+    result.innerText = `A média do aluno ${name} é ${average} e a situação dele é ${average >= passingGrade ? 'aprovado' : 'reprovado'}.`;
 }

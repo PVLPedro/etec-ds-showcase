@@ -1,12 +1,19 @@
+const button = document.getElementById('button');
+const result = document.getElementById('result');
+const wageInput = document.getElementById('wage');
+
+button.addEventListener('click', calc);
+
 function calc() {
-    let a = +document.getElementById('sal').value;
-    let b = a / 1293;
+    let wage = Number(wageInput.value);
+    let minimalWage = 1293.2;
 
-    let r = document.getElementById('result');
-
-    if (b < 2) {
-        r.innerText = 'Seu salário equivale a ' + b.toFixed(2).replace('.', ',') + ' salário mínimo.';
-    } else {
-        r.innerText = 'Seu salário equivale a ' + b.toFixed(2).replace('.', ',') + ' salários mínimos.';
+    if (wage <= 0) {
+        result.innerText = 'Insira um valor válido.';
+        return;
     }
+
+    let amount = wage / minimalWage;
+
+    result.innerText = `Seu salário equivale a ${amount.toFixed(1).replace('.', ',')} ${amount === 1 ? 'salário' : 'salários'} mínimo.`;
 }

@@ -6,7 +6,6 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Atividade 16</title>
         <link href="../../assets/css/style.css" rel="stylesheet" type="text/css" />
-        <link href="./style.css" rel="stylesheet" type="text/css" />
     </head>
     <body>
         <div class="cg">
@@ -19,27 +18,29 @@
                 <span>|</span>
                 <a href="../17-temperaturas/index.html">Atividade 17 <img src="../../assets/images/next.png" /></a>
             </nav>
-            <section class="cartao">
-                <div class="enunciado">
-                    <h3>Atividade 16</h3>
-                    <p>
-                        Faça um algoritmo que leia três valores que representam os três lados de um triângulo, verifique
-                        se são válidos e determine se o triângulo é equilátero, isósceles ou escaleno.
-                    </p>
-                </div>
-                <div class="atividade">
-                    <p>Insira a medida de cada lado de um triângulo.</p>
-                    <input type="number" id="av" placeholder="Insira um valor" />
-                    <input type="number" id="bv" placeholder="Insira um valor" />
-                    <input type="number" id="cv" placeholder="Insira um valor" />
-                </div>
-                <div class="btt">
-                    <button onclick="calc()">Calcular</button>
-                </div>
-                <div class="text">
-                    <p id="result">O resultado será exibido aqui</p>
-                </div>
-            </section>
+            <main>
+                <section class="card">
+                    <div class="statement">
+                        <h3>Atividade 16</h3>
+                        <p>
+                            Faça um algoritmo que leia três valores que representam os três lados de um triângulo,
+                            verifique se são válidos e determine se o triângulo é equilátero, isósceles ou escaleno.
+                        </p>
+                    </div>
+                    <div class="activity">
+                        <p>Insira a medida de cada lado de um triângulo.</p>
+                        <input type="number" id="lineA" placeholder="Insira um valor" />
+                        <input type="number" id="lineB" placeholder="Insira um valor" />
+                        <input type="number" id="lineC" placeholder="Insira um valor" />
+                    </div>
+                    <div class="btt">
+                        <button id="button">Calcular</button>
+                    </div>
+                    <div class="text">
+                        <p id="result">O resultado será exibido aqui</p>
+                    </div>
+                </section>
+            </main>
         </div>
         <script src="./script.js"></script>
         <script src="../../assets/js/script.js"></script>

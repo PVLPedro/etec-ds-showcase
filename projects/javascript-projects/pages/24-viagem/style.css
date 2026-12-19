@@ -2,11 +2,11 @@ nav {
     width: 400px;
 }
 
-.cartao {
+.card {
     width: 400px;
 }
 
-.cartao,
+.card,
 ::placeholder,
 button {
     letter-spacing: 0.7px;
@@ -23,7 +23,7 @@ button {
     color: #ffc09f;
 }
 
-.atividade div input {
+.activity div input {
     margin: 4px 0;
     width: 60%;
 }
@@ -33,7 +33,7 @@ button {
     width: 50%;
 }
 
-.atividade div p {
+.activity div p {
     width: 10%;
     text-align: center;
     margin: auto 0;

@@ -6,7 +6,6 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Atividade 14</title>
         <link href="../../assets/css/style.css" rel="stylesheet" type="text/css" />
-        <link href="./style.css" rel="stylesheet" type="text/css" />
     </head>
     <body>
         <div class="cg">
@@ -17,33 +16,28 @@
                 <span>|</span>
                 <a href="../15-contagem-idade/index.html">Atividade 15 <img src="../../assets/images/next.png" /></a>
             </nav>
-            <section class="cartao">
-                <div class="enunciado">
-                    <h3>Atividade 14</h3>
-                    <p>
-                        Faça um algoritmo que receba um valor A e B e troque o valor de A por B e vice-versa e imprima
-                        na tela os valores.
-                    </p>
-                </div>
-                <div class="atividade">
-                    <p>Insira o valor de A e B e seus valores serão trocados.</p>
-                    <div><input type="number" id="av" placeholder="Insira o valor de A" /><span>A</span></div>
-                    <div><input type="number" id="bv" placeholder="Insira o valor de B" /><span>B</span></div>
-                </div>
-                <div class="btt">
-                    <button onclick="calc()">Calcular</button>
-                </div>
-                <div class="text">
-                    <div>
+            <main>
+                <section class="card">
+                    <div class="statement">
+                        <h3>Atividade 14</h3>
+                        <p>
+                            Faça um algoritmo que receba um valor A e B e troque o valor de A por B e vice-versa e
+                            imprima na tela os valores.
+                        </p>
+                    </div>
+                    <div class="activity">
+                        <p>Insira o valor de A e B e seus valores serão trocados.</p>
+                        <div><input type="number" id="inputA" placeholder="Insira o valor de A" /><span>A</span></div>
+                        <div><input type="number" id="inputB" placeholder="Insira o valor de B" /><span>B</span></div>
+                    </div>
+                    <div class="btt">
+                        <button id="button">Calcular</button>
+                    </div>
+                    <div class="text">
                         <p id="result">O resultado será exibido aqui</p>
-                        <p id="resulta"></p>
                     </div>
-                    <div>
-                        <p id="result2"></p>
-                        <b id="resultb"></b>
-                    </div>
-                </div>
-            </section>
+                </section>
+            </main>
         </div>
         <script src="./script.js"></script>
         <script src="../../assets/js/script.js"></script>

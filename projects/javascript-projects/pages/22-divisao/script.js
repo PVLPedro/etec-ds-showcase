@@ -7,8 +7,14 @@ button.addEventListener('click', calc);
 
 function calc() {
     let dividend = Number(dividendInput.value),
-        divisor = Number(divisorInput.value),
-        quotient = dividend / divisor,
+        divisor = Number(divisorInput.value);
+
+    if (!dividend || !divisor) {
+        result.innerText = 'Insira os valores.';
+        return;
+    }
+
+    let quotient = dividend / divisor,
         remainder = dividend % divisor;
 
     result.innerText = `O Quociente é ${Math.floor(quotient)} e o Resto é ${remainder}`;

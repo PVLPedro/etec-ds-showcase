@@ -8,6 +8,12 @@ button.addEventListener('click', calc);
 function calc() {
     let time = Number(timeInput.value);
     let distance = Number(distanceInput.value);
+
+    if (!time || !distance) {
+        result.innerText = 'Insira os valores.';
+        return;
+    }
+
     let consumption = 12;
 
     let averageSpeed = (distance / time).toFixed(1);

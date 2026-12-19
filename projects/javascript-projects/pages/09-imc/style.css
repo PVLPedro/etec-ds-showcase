@@ -1,6 +1,4 @@
-/* Atividade 9: apenas o que é diferente do assets/css/style.css */
-
-.cartao {
+.card {
     width: 350px;
 }
 
@@ -24,11 +22,11 @@
     color: #ffb2b2;
 }
 
-.atividade p {
+.activity p {
     text-align: center;
 }
 
-.atividade div {
+.activity div {
     gap: 5px;
 }
 

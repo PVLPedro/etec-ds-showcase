@@ -1,9 +1,7 @@
-/* Atividade 15: apenas o que é diferente do assets/css/style.css */
-
-.cartao {
+.card {
     width: 430px;
 }
 
-.atividade div input {
+.activity div input {
     margin: 4px auto;
 }

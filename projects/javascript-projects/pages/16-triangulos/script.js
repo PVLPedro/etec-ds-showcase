@@ -1,15 +1,25 @@
+const button = document.getElementById('button');
+const lineA = document.getElementById('lineA');
+const lineB = document.getElementById('lineB');
+const lineC = document.getElementById('lineC');
+
+button.addEventListener('click', calc);
+
 function calc() {
-    let av = +document.getElementById('av').value;
-    let bv = +document.getElementById('bv').value;
-    let cv = +document.getElementById('cv').value;
+    let lineAValue = Number(lineA.value);
+    let lineBValue = Number(lineB.value);
+    let lineCValue = Number(lineC.value);
 
-    let r = document.getElementById('result');
+    if (!lineAValue || !lineBValue || !lineCValue) {
+        result.innerText = 'Insira valores válidos';
+        return;
+    }
 
-    if (av == bv && bv == cv) {
-        r.innerText = 'O triângulo é equilátero.';
-    } else if (av == bv || av == cv || bv == cv) {
-        r.innerText = 'O triângulo é isóceles.';
+    if (lineAValue === lineBValue && lineBValue === lineCValue) {
+        result.innerText = 'O triângulo é equilátero.';
+    } else if (lineAValue === lineBValue || lineAValue === lineCValue || lineBValue === lineCValue) {
+        result.innerText = 'O triângulo é isóceles.';
     } else {
-        r.innerText = 'O triângulo é escaleno.';
+        result.innerText = 'O triângulo é escaleno.';
     }
 }

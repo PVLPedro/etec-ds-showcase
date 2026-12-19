@@ -17,37 +17,41 @@
                 <span>|</span>
                 <a href="../12-pagamento/index.html">Atividade 12 <img src="../../assets/images/next.png" /></a>
             </nav>
-            <section class="cartao">
-                <div class="enunciado">
-                    <h3>Atividade 11</h3>
-                    <p>
-                        Faça um algoritmo que leia quatro notas obtidas por um aluno, calcule a média das nota obtidas,
-                        imprima na tela o nome do aluno e se o aluno foi aprovado ou reprovado. Para o aluno ser
-                        considerado aprovado sua média final deve ser maior ou igual a 7.
-                    </p>
-                </div>
-                <div class="atividade">
-                    <p>Insira quatro notas de um aluno e será calculada a média. Será informada a situação do aluno.</p>
-                    <div class="nome">
-                        <input id="name" placeholder="Insira o nome do aluno" />
+            <main>
+                <section class="card">
+                    <div class="statement">
+                        <h3>Atividade 11</h3>
+                        <p>
+                            Faça um algoritmo que leia quatro notas obtidas por um aluno, calcule a média das nota
+                            obtidas, imprima na tela o nome do aluno e se o aluno foi aprovado ou reprovado. Para o
+                            aluno ser considerado aprovado sua média final deve ser maior ou igual a 7.
+                        </p>
                     </div>
-                    <div>
-                        <input type="number" id="na" placeholder="Insira a primeira nota" />
-                        <input type="number" id="nb" placeholder="Insira a segunda nota" />
+                    <div class="activity">
+                        <p>
+                            Insira quatro notas de um aluno e será calculada a média. Será informada a situação do
+                            aluno.
+                        </p>
+                        <div class="nome">
+                            <input id="name" placeholder="Insira o nome do aluno" />
+                        </div>
+                        <div>
+                            <input type="number" class="grade" placeholder="Insira a primeira nota" />
+                            <input type="number" class="grade" placeholder="Insira a segunda nota" />
+                        </div>
+                        <div>
+                            <input type="number" class="grade" placeholder="Insira a terceira nota" />
+                            <input type="number" class="grade" placeholder="Insira a quarta nota" />
+                        </div>
                     </div>
-                    <div>
-                        <input type="number" id="nc" placeholder="Insira a terceira nota" />
-                        <input type="number" id="nd" placeholder="Insira a quarta nota" />
+                    <div class="btt">
+                        <button id="button">Calcular</button>
                     </div>
-                </div>
-                <div class="btt">
-                    <button onclick="calc()">Calcular</button>
-                </div>
-                <div class="text">
-                    <p id="result">O resultado será exibido aqui</p>
-                    <p id="resultsi"></p>
-                </div>
-            </section>
+                    <div class="text">
+                        <p id="result">O resultado será exibido aqui</p>
+                    </div>
+                </section>
+            </main>
         </div>
         <script src="./script.js"></script>
         <script src="../../assets/js/script.js"></script>

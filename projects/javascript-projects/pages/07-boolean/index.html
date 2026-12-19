@@ -17,35 +17,33 @@
                 <span>|</span>
                 <a href="../08-ordenar/index.html">Atividade 8 <img src="../../assets/images/next.png" /></a>
             </nav>
-            <section class="cartao">
-                <div class="enunciado">
+            <section class="card">
+                <div class="statement">
                     <h3>Atividade 7</h3>
                     <p>
                         Faça um algoritmo que leia dois valores booleanos (lógicos) e determine se ambos são VERDADEIRO
                         ou FALSO.
                     </p>
                 </div>
-                <div class="atividade">
+                <div class="activity">
                     <p>
                         Selecione 0 ou 1 nas caixas abaixo. Será exibido se ambos são VERDADEIROS, FALSOS ou diferentes.
                         (0 = FALSO e 1 = VERDADEIRO)
                     </p>
-                    <select name="valor1" id="av">
-                        <option label="1" id="a1">1</option>
-                        <option label="0" id="a0">0</option>
+                    <select name="selectA" id="selectA">
+                        <option value="true">1</option>
+                        <option value="false">0</option>
                     </select>
-                    <select name="valor2" id="bv">
-                        <option label="1" id="b1">1</option>
-                        <option label="0" id="b0">0</option>
+                    <select name="selectB" id="selectB">
+                        <option value="true">1</option>
+                        <option value="false">0</option>
                     </select>
                 </div>
                 <div class="btt">
-                    <button onclick="calc()">Calcular</button>
+                    <button id="button">Calcular</button>
                 </div>
                 <div class="text">
                     <p id="result">O resultado será exibido aqui</p>
-                    <p id="result2"></p>
-                    <p id="result3"></p>
                 </div>
             </section>
         </div>

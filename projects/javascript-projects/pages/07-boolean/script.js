@@ -1,28 +1,18 @@
+const button = document.getElementById('button');
+const result = document.getElementById('result');
+const selectA = document.getElementById('selectA');
+const selectB = document.getElementById('selectB');
+
+button.addEventListener('click', calc);
+
 function calc() {
-    let av = +document.getElementById('av').value;
-    let bv = +document.getElementById('bv').value;
+    let valueA = selectA.value;
+    let valueB = selectB.value;
 
-    console.log(av, bv);
+    result.innerText = `Valor A é ${checkBoolean(valueA)} e o Valor B é ${checkBoolean(valueB)}. Os dois são ${valueA === valueB ? 'iguais' : 'diferentes'}`;
+}
 
-    let r = document.getElementById('result');
-    let r2 = document.getElementById('result2');
-    let r3 = document.getElementById('result3');
-
-    if (av == true && bv == true) {
-        r.innerText = av + ' é VERDADEIRO';
-        r2.innerText = bv + ' é VERDADEIRO';
-        r3.innerText = 'Ambos são VERDADEIROS';
-    } else if (av == false && bv == false) {
-        r.innerText = av + ' é FALSO';
-        r2.innerText = bv + ' é FALSO';
-        r3.innerText = 'Ambos são FALSOS';
-    } else if (av == true && bv == false) {
-        r.innerText = av + ' é VERDADEIRO';
-        r2.innerText = bv + ' é FALSO';
-        r3.innerText = 'Eles são diferentes';
-    } else if (av == false && bv == true) {
-        r.innerText = av + ' é FALSO';
-        r2.innerText = bv + ' é VERDADEIRO';
-        r3.innerText = 'Eles são diferentes';
-    }
+function checkBoolean(value) {
+    if (value === 'true') return 'VERDADEIRO';
+    return 'FALSO';
 }

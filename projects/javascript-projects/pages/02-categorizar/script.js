@@ -1,12 +1,16 @@
+const button = document.getElementById('button');
+const result = document.getElementById('result');
+const input = document.getElementById('input');
+
+button.addEventListener('click', calc);
+
 function calc() {
-    let pi = +document.getElementById('poui').value;
+    let value = Number(input.value);
 
-    let r = document.getElementById('result');
+    result.innerText = `${value} é ${checkNumber(value)}`;
+}
 
-    if (pi % 2 === 0) {
-        r.innerText = pi + ' é PAR';
-    }
-    if (pi % 2 === 1) {
-        r.innerText = pi + ' é ÍMPAR';
-    }
+function checkNumber(value) {
+    if (value % 2 === 0) return 'PAR';
+    return 'ÍMPAR';
 }

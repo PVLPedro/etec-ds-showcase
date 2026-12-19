@@ -17,7 +17,7 @@
     margin: 4px;
 }
 
-.atividades {
+.activities {
     display: flex;
     position: absolute;
     top: 20%;
@@ -144,9 +144,9 @@ nav a:hover {
     border-radius: 10px;
 }
 
-/* Cartão da atividade (enunciado + campos + resultado) */
+/* Cartão da activity (statement + campos + resultado) */
 
-.cartao {
+.card {
     position: absolute;
     top: 50%;
     left: 50%;
@@ -158,28 +158,28 @@ nav a:hover {
     transition: transform var(--transition);
 }
 
-.enunciado {
+.statement {
     padding-bottom: 10px;
     border-bottom: 2px solid var(--color-border);
 }
 
-.enunciado p,
-.atividade p {
+.statement p,
+.activity p {
     font-size: 14px;
 }
 
-.atividade {
+.activity {
     margin: 20px 0;
 }
 
 /* Linha com mais de um elemento lado a lado (campo + unidade, dois campos...) */
-.atividade div {
+.activity div {
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-.atividade div input {
+.activity div input {
     margin: 8px 0;
 }
 
@@ -242,7 +242,7 @@ button:hover {
 
 /* Painel lateral que abre ao clicar no ícone do cartão (atividades 9, 12 e 24).
    O script (assets/js/script.js) só alterna a classe .exp no cartão; o resto é aqui.
-   O .painel precisa vir DEPOIS do .cartao no HTML por causa do seletor "~". */
+   O .painel precisa vir DEPOIS do .card no HTML por causa do seletor "~". */
 
 .imagem {
     position: absolute;
@@ -265,15 +265,15 @@ button:hover {
     transition: var(--transition);
 }
 
-.cartao.exp {
+.card.exp {
     transform: translate(0, -50%);
 }
 
-.cartao.exp ~ .painel {
+.card.exp ~ .painel {
     opacity: 1;
     transform: translate(-100%, -50%);
 }
 
-.cartao.exp .seta {
+.card.exp .seta {
     transform: translateY(20%) rotate(180deg);
 }

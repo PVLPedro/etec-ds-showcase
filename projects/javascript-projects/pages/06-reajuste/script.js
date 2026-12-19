@@ -1,8 +1,18 @@
+const button = document.getElementById('button');
+const result = document.getElementById('result');
+const valueInput = document.getElementById('value');
+
+button.addEventListener('click', calc);
+
 function calc() {
-    let a = +document.getElementById('av').value;
-    let b = a * 1.05;
+    let value = Number(valueInput.value);
 
-    let r = document.getElementById('result');
+    if (!value) {
+        result.innerText = 'Insira um valor.';
+        return;
+    }
 
-    r.innerText = 'O reajuste é de ' + b.toFixed(2).replace('.', ',');
+    value = value * 1.05;
+
+    result.innerText = `O reajuste é de ${value.toFixed(2).replace('.', ',')}`;
 }

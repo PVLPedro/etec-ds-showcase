@@ -19,46 +19,50 @@
                 <span>|</span>
                 <a href="../13-maioridade/index.html">Atividade 13 <img src="../../assets/images/next.png" /></a>
             </nav>
-            <section class="cartao">
-                <div class="imagem">
-                    <img src="../../assets/images/previous.png" class="seta" />
+            <main>
+                <section class="card">
+                    <div class="imagem">
+                        <img src="../../assets/images/previous.png" class="seta" />
+                    </div>
+                    <div class="statement">
+                        <h3>Atividade 12</h3>
+                        <p>
+                            Faça um algoritmo que leia o valor de um produto e determine o valor que deve ser pago,
+                            conforme a escolha da forma de pagamento. pelo comprador e imprima na tela o valor final do
+                            produto a ser pago.
+                        </p>
+                    </div>
+                    <div class="activity">
+                        <p>Insira o valor de um produto.</p>
+                        <input type="number" id="value" placeholder="Insira um valor" />
+                        <select name="method" id="method">
+                            <option value="1">Dinheiro ou Pix</option>
+                            <option value="2">Cartão de crédito</option>
+                            <option value="3">Parcelado em 2 vezes</option>
+                            <option value="4">Parcelado em 3 ou mais vezes</option>
+                        </select>
+                        <span class="more-installments">
+                            <p>Se for parcelado em 3 ou mais vezes, insira o número de parcelas.</p>
+                            <div>
+                                <input type="number" id="installments" placeholder="Quantidade de parcelas" min="3" />
+                            </div>
+                        </span>
+                    </div>
+                    <div class="btt">
+                        <button id="button">Calcular</button>
+                    </div>
+                    <div class="text">
+                        <p id="result">O resultado será exibido aqui</p>
+                    </div>
+                </section>
+                <div class="painel">
+                    <h3>Tabela de Formas de Pagamento:</h3>
+                    <p>À Vista em Dinheiro ou Pix, recebe 15% de desconto</p>
+                    <p>À Vista no cartão de crédito, recebe 10% de desconto</p>
+                    <p>Parcelado no cartão em duas vezes, preço normal do produto sem juros</p>
+                    <p>Parcelado no cartão em três vezes ou mais, preço normal do produto mais juros de 10%</p>
                 </div>
-                <div class="enunciado">
-                    <h3>Atividade 12</h3>
-                    <p>
-                        Faça um algoritmo que leia o valor de um produto e determine o valor que deve ser pago, conforme
-                        a escolha da forma de pagamento. pelo comprador e imprima na tela o valor final do produto a ser
-                        pago.
-                    </p>
-                </div>
-                <div class="atividade">
-                    <p>Insira o valor de um produto.</p>
-                    <input type="number" id="value" placeholder="Insira um valor" />
-                    <select name="forma" id="forma">
-                        <option label="Dinheiro ou Pix" id="f1">1</option>
-                        <option label="Cartão de crédtio" id="f2">2</option>
-                        <option label="Parcelado em 2 vezes" id="f3">3</option>
-                        <option label="Parcelado em 3 ou mais vezes" id="f4">4</option>
-                    </select>
-                    <p>Se for parcelado em 3 ou mais vezes, insira o número de parcelas.</p>
-                    <span id="ifforma"
-                        ><input type="number" id="tempo" placeholder="Quantidade de parcelas" min="3"
-                    /></span>
-                </div>
-                <div class="btt">
-                    <button onclick="calc()">Calcular</button>
-                </div>
-                <div class="text">
-                    <p id="result">O resultado será exibido aqui</p>
-                </div>
-            </section>
-            <div class="painel">
-                <h3>Tabela de Formas de Pagamento:</h3>
-                <p>À Vista em Dinheiro ou Pix, recebe 15% de desconto</p>
-                <p>À Vista no cartão de crédito, recebe 10% de desconto</p>
-                <p>Parcelado no cartão em duas vezes, preço normal do produto sem juros</p>
-                <p>Parcelado no cartão em três vezes ou mais, preço normal do produto mais juros de 10%</p>
-            </div>
+            </main>
         </div>
         <script src="./script.js"></script>
         <script src="../../assets/js/script.js"></script>

@@ -6,7 +6,6 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Atividade 10</title>
         <link href="../../assets/css/style.css" rel="stylesheet" type="text/css" />
-        <link href="./style.css" rel="stylesheet" type="text/css" />
     </head>
     <body>
         <div class="cg">
@@ -17,26 +16,29 @@
                 <span>|</span>
                 <a href="../11-media-aprovada/index.html">Atividade 11 <img src="../../assets/images/next.png" /></a>
             </nav>
-            <section class="cartao">
-                <div class="enunciado">
-                    <h3>Atividade 10</h3>
-                    <p>
-                        Faça um algoritmo que leia três notas obtidas por um aluno, e imprima na tela a média das notas.
-                    </p>
-                </div>
-                <div class="atividade">
-                    <p>Insira três notas de um aluno e será calculada a média.</p>
-                    <input type="number" id="na" placeholder="Insira a primeira nota" />
-                    <input type="number" id="nb" placeholder="Insira a segunda nota" />
-                    <input type="number" id="nc" placeholder="Insira a terceira nota" />
-                </div>
-                <div class="btt">
-                    <button onclick="calc()">Calcular</button>
-                </div>
-                <div class="text">
-                    <p id="result">O resultado será exibido aqui</p>
-                </div>
-            </section>
+            <main>
+                <section class="card">
+                    <div class="statement">
+                        <h3>Atividade 10</h3>
+                        <p>
+                            Faça um algoritmo que leia três notas obtidas por um aluno, e imprima na tela a média das
+                            notas.
+                        </p>
+                    </div>
+                    <div class="activity">
+                        <p>Insira três notas de um aluno e será calculada a média.</p>
+                        <input type="number" class="grade" placeholder="Insira a primeira nota" />
+                        <input type="number" class="grade" placeholder="Insira a segunda nota" />
+                        <input type="number" class="grade" placeholder="Insira a terceira nota" />
+                    </div>
+                    <div class="btt">
+                        <button id="button">Calcular</button>
+                    </div>
+                    <div class="text">
+                        <p id="result">O resultado será exibido aqui</p>
+                    </div>
+                </section>
+            </main>
         </div>
         <script src="./script.js"></script>
         <script src="../../assets/js/script.js"></script>

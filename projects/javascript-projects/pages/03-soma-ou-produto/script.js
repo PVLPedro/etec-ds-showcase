@@ -1,18 +1,26 @@
+const button = document.getElementById('button');
+const result = document.getElementById('result');
+const inputA = document.getElementById('inputA');
+const inputB = document.getElementById('inputB');
+
+button.addEventListener('click', calc);
+
 function calc() {
-    let a = +document.getElementById('av').value;
-    let b = +document.getElementById('bv').value;
+    let valueA = Number(inputA.value);
+    let valueB = Number(inputB.value);
 
-    let r = document.getElementById('result');
-    let r2 = document.getElementById('result2');
-    let ra = document.getElementById('ra');
-    let rb = document.getElementById('rb');
-    let rc = document.getElementById('rc');
+    if (!valueA || !valueB) {
+        result.innerText = 'Insira os valores.';
+        return;
+    }
 
-    if (a == b) {
-        c = a + b;
-        r.innerText = a + ' é igual a ' + b + ', logo, a soma é ' + c;
+    let calculation = 0;
+
+    if (valueA === valueB) {
+        calculation = valueA + valueB;
+        result.innerText = `${valueA} é igual a ${valueB}, logo, a soma é ${calculation}`;
     } else {
-        c = a * b;
-        r.innerText = a + ' não é igual a ' + b + ', logo, seu produto é ' + c;
+        calculation = valueA * valueB;
+        result.innerText = `${valueA} é diferente de ${valueB}, logo, o produto é ${calculation}`;
     }
 }

@@ -1,14 +1,23 @@
+const button = document.getElementById('button');
+const inputA = document.getElementById('inputA');
+const inputB = document.getElementById('inputB');
+const result = document.getElementById('result');
+
+button.addEventListener('click', calc);
+
 function calc() {
-    let a = +document.getElementById('av').value;
-    let b = +document.getElementById('bv').value;
-    let an = b;
-    let bn = a;
-    a = an;
-    b = bn;
+    let valueA = Number(inputA.value);
+    let valueB = Number(inputB.value);
 
-    let r = document.getElementById('result');
-    let r2 = document.getElementById('result2');
+    if (!valueA || !valueB) {
+        result.innerText = `Insira os valores.`;
+        return;
+    }
 
-    r.innerText = 'Agora, o valor de A é ' + a;
-    r2.innerText = 'Agora, o valor de B é ' + b;
+    const values = [valueA, valueB];
+
+    valueB = values[0];
+    valueA = values[1];
+
+    result.innerText = `Agora, o valor de A é ${valueA} e o valor de B é ${valueB}`;
 }

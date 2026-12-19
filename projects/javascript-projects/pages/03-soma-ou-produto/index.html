@@ -6,7 +6,6 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Atividade 3</title>
         <link href="../../assets/css/style.css" rel="stylesheet" type="text/css" />
-        <link href="./style.css" rel="stylesheet" type="text/css" />
     </head>
     <body>
         <div class="cg">
@@ -17,32 +16,35 @@
                 <span>|</span>
                 <a href="../04-vizinhos/index.html">Atividade 4 <img src="../../assets/images/next.png" /></a>
             </nav>
-            <section class="cartao">
-                <div class="enunciado">
-                    <h3>Atividade 3</h3>
-                    <p>
-                        Faça um algoritmo que leia dois valores inteiros, A e B, se os valores de A e B forem iguais,
-                        deverá somar os dois valores.
-                    </p>
-                    <p>
-                        Caso contrário, deverá multiplicar A por B. Ao final de qualquer um dos cálculos, deve-se
-                        atribuir o resultado a uma variável C e imprimir seu valor na tela.
-                    </p>
-                </div>
-                <div class="atividade">
-                    <p>
-                        Insira um valor para A e B. Estes serão somados se forem iguais e multiplicados caso não forem.
-                    </p>
-                    <input type="number" id="av" placeholder="Valor de A" />
-                    <input type="number" id="bv" placeholder="Valor de B" />
-                </div>
-                <div class="btt">
-                    <button onclick="calc()">Calcular</button>
-                </div>
-                <div class="text">
-                    <p id="result">O resultado será exibido aqui</p>
-                </div>
-            </section>
+            <main>
+                <section class="card">
+                    <div class="statement">
+                        <h3>Atividade 3</h3>
+                        <p>
+                            Faça um algoritmo que leia dois valores inteiros, A e B, se os valores de A e B forem
+                            iguais, deverá somar os dois valores.
+                        </p>
+                        <p>
+                            Caso contrário, deverá multiplicar A por B. Ao final de qualquer um dos cálculos, deve-se
+                            atribuir o resultado a uma variável C e imprimir seu valor na tela.
+                        </p>
+                    </div>
+                    <div class="activity">
+                        <p>
+                            Insira um valor para A e B. Estes serão somados se forem iguais e multiplicados caso não
+                            forem.
+                        </p>
+                        <input type="number" id="inputA" placeholder="Valor de A" />
+                        <input type="number" id="inputB" placeholder="Valor de B" />
+                    </div>
+                    <div class="btt">
+                        <button id="button">Calcular</button>
+                    </div>
+                    <div class="text">
+                        <p id="result">O resultado será exibido aqui</p>
+                    </div>
+                </section>
+            </main>
         </div>
         <script src="./script.js"></script>
         <script src="../../assets/js/script.js"></script>

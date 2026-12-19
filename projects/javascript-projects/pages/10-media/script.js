@@ -1,11 +1,22 @@
+const button = document.getElementById('button');
+const result = document.getElementById('result');
+const gradeInputs = document.querySelectorAll('.grade');
+
+button.addEventListener('click', calc);
+
 function calc() {
-    let na = +document.getElementById('na').value;
-    let nb = +document.getElementById('nb').value;
-    let nc = +document.getElementById('nc').value;
+    let grades = [];
 
-    let r = document.getElementById('result');
+    gradeInputs.forEach((grade) => {
+        if (grade.value) grades.push(Number(grade?.value));
+    });
 
-    let me = (na + nb + nc) / 3;
+    if (grades.length < 3) {
+        result.innerText = 'Insira valores válidos.';
+        return;
+    }
 
-    r.innerText = 'A média do aluno é ' + me;
+    let average = grades.reduce((acc, value) => acc + value, 0) / grades.length;
+
+    result.innerText = `A média do aluno é ${average}.`;
 }
