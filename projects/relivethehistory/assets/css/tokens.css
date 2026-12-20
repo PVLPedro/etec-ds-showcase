@@ -1,0 +1,24 @@
+@font-face {
+    font-family: IntroRust-Base;
+    src: url(../fonts/IntroRust-base.otf);
+}
+
+@font-face {
+    font-family: Montserrat-Bold;
+    src: url(../fonts/MontserratAlternates-Bold.otf);
+}
+
+@font-face {
+    font-family: LeaguesSpartan-Bold;
+    src: url(../fonts/LeagueSpartan-Bold.otf);
+}
+
+:root {
+    --font-intro: IntroRust-Base;
+    --font-montserrat: Montserrat-Bold;
+    --font-leagues: LeaguesSpartan-Bold;
+
+    --color-bg-dark: #212121;
+    --color-bg-light: #383838;
+    --color-backdrop: #000;
+}

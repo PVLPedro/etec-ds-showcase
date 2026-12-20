@@ -1,0 +1,9 @@
+.illustration {
+    opacity: 0.1;
+    height: 117px;
+    filter: saturate(0%);
+}
+
+.illustration:hover {
+    opacity: 0.5;
+}
