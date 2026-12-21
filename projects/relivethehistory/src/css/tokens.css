@@ -1,16 +1,16 @@
 @font-face {
     font-family: IntroRustBase;
-    src: url(../fonts/intro-rust-base.otf);
+    src: url(../../assets/fonts/intro-rust-base.otf);
 }
 
 @font-face {
     font-family: LeagueSpartanBold;
-    src: url(../fonts/league-spartan-bold.otf);
+    src: url(../../assets/fonts/league-spartan-bold.otf);
 }
 
 @font-face {
     font-family: GlacialIndifferenceRegular;
-    src: url(../fonts/glacial-indifference-regular.otf);
+    src: url(../../assets/fonts/glacial-indifference-regular.otf);
 }
 
 :root {

@@ -1,26 +1,26 @@
 @font-face {
     font-family: CovesBold;
-    src: url(../fonts/coves-bold.otf);
+    src: url(../../assets/fonts/coves-bold.otf);
 }
 @font-face {
     font-family: CovesLight;
-    src: url(../fonts/coves-light.otf);
+    src: url(../../assets/fonts/coves-light.otf);
 }
 @font-face {
     font-family: AgusSans;
-    src: url(../fonts/agus-sans.otf);
+    src: url(../../assets/fonts/agus-sans.otf);
 }
 @font-face {
     font-family: Cinzel;
-    src: url(../fonts/cinzel-bold.otf);
+    src: url(../../assets/fonts/cinzel-bold.otf);
 }
 @font-face {
     font-family: Fragmentcore;
-    src: url(../fonts/fragmentcore.otf);
+    src: url(../../assets/fonts/fragmentcore.otf);
 }
 @font-face {
     font-family: FuturaL;
-    src: url(../fonts/futura-light.otf);
+    src: url(../../assets/fonts/futura-light.otf);
 }
 
 :root {

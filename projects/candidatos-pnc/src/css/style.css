@@ -1,21 +1,21 @@
 @font-face {
     font-family: IntroRust;
-    src: url(../fonts/intro-rust-base.otf);
+    src: url(../../assets/fonts/intro-rust-base.otf);
 }
 
 @font-face {
     font-family: MontserratMedium;
-    src: url(../fonts/montserrat-medium.otf);
+    src: url(../../assets/fonts/montserrat-medium.otf);
 }
 
 @font-face {
     font-family: LatoMedium;
-    src: url(../fonts/lato-medium.ttf);
+    src: url(../../assets/fonts/lato-medium.ttf);
 }
 
 @font-face {
     font-family: LatoBlack;
-    src: url(../fonts/lato-black.ttf);
+    src: url(../../assets/fonts/lato-black.ttf);
 }
 
 :root {
