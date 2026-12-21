@@ -1,9 +1,8 @@
-
 # Etec DS Showcase
 
 ## 1. Sobre o projeto
 
-Este repositório, `etec-ds-showcase`, é uma das três partes de um projeto maior, cujo objetivo é arquivar, apresentar e revisitar as habilidades adquiridas ao longo de três anos de estudos no curso de Desenvolvimento de Sistemas em uma Etec.
+Este repositório, `etec-ds-showcase`, tem o objetivo de arquivar, apresentar e revisitar as habilidades adquiridas ao longo de três anos de estudos no curso de Desenvolvimento de Sistemas em uma Etec.
 
 <!-- Em breve: links para os outros repositórios. -->
 
@@ -19,17 +18,12 @@ As revisões priorizam a legibilidade, a organização, a facilidade de manuten�
 
 ### 2.1. Projetos listados
 
-Os projetos presentes neste repositório estão divididos em duas categorias:
+Os projetos presentes neste repositório são os seguintes:
 
-**1. Projetos maiores**
--   **Projeto Cicada:** mini blog que documenta o mistério da Cicada 3301.
--   **Candidatos PNC:** página de divulgação de um partido político fictício, desenvolvido como atividade em grupo.
--   **Relive The History:** documentação completa de um jogo fictício de cartas sobre a história mundial.
--   **JavaScriptsProjects:** conjunto de pequenas soluções desenvolvidas em JavaScript.
-
-**2. Projetos menores**
--   **Processador:** breve explicação sobre o funcionamento de um processador.
--   **Queimadas:** página criada para uma breve competição com foco na conscientização sobre um tema ambiental.
+- **Projeto Cicada:** mini blog que documenta o mistério da Cicada 3301.
+- **Candidatos PNC:** página de divulgação de um partido político fictício, desenvolvido como atividade em grupo.
+- **Relive The History:** documentação completa de um jogo fictício de cartas sobre a história mundial.
+- **JavaScriptsProjects:** conjunto de pequenas soluções desenvolvidas em JavaScript.
 
 <!-- Em breve: links para cada projeto. -->
 
@@ -46,11 +40,8 @@ Por outro lado, os códigos-fonte, a estrutura de arquivos e diretórios, a orga
 As alterações realizadas nos projetos respeitam seus objetivos e contextos originais. Para orientar as revisões, os problemas e as características existentes são classificados em três categorias:
 
 1.  **Problemas de implementação:** falhas ou inconsistências que podem ser corrigidas sem descaracterizar a proposta original. Esses problemas devem ser corrigidos quando estiverem dentro do escopo da revisão.
-    
 2.  **Limitações do projeto original:** características que restringem o funcionamento, a usabilidade ou a evolução do projeto, mas cuja solução pode exigir mudanças que ultrapassem o escopo atual. Essas limitações devem ser identificadas e documentadas. Quando sua correção exigir mudanças incompatíveis com os objetivos desta revisão, poderão ser reservadas para uma futura reformulação.
-    
 3.  **Requisitos e decisões contextuais:** características determinadas por requisitos acadêmicos, restrições técnicas ou decisões conscientes de projeto. Elas devem ser avaliadas de acordo com seu contexto, evitando alterações que contrariem os requisitos que as originaram.
-    
 
 ### 2.4. Documentação dos projetos
 
@@ -59,15 +50,10 @@ Cada projeto possui seu próprio README, responsável por documentar suas partic
 Os READMEs específicos abordam os seguintes tópicos:
 
 1.  **Sobre o projeto:** origem, finalidade e objetivos da revisão.
-    
 2.  **Organização / Estrutura de código:** particularidades da estrutura de arquivos e da organização do código.
-    
 3.  **Decisões e mudanças:** principais alterações, problemas identificados, soluções adotadas e respectivas justificativas.
-    
 4.  **Elementos mantidos:** características preservadas deliberadamente e os motivos para sua manutenção.
-    
 5.  **Limitações:** restrições conhecidas que permaneceram após a revisão e possíveis caminhos de evolução.
-    
 
 ## 3. Organização dos projetos
 
@@ -86,13 +72,9 @@ A proposta é desenvolver soluções adequadas às necessidades de cada projeto,
 Todos os projetos passaram por uma revisão de seus códigos-fonte, com o objetivo de estabelecer padrões consistentes de organização, legibilidade e manutenção. Entre os principais aspectos considerados, estão:
 
 1.  **Identação e espaçamento:** a formatação do HTML, CSS e JavaScript foi padronizada, incluindo a identação, o espaçamento entre linhas, a separação de blocos lógicos e outros aspectos que contribuem para a legibilidade do código.
-    
 2.  **Semântica e estrutura:** foram priorizados o uso adequado dos elementos semânticos do HTML e a organização lógica do código, visando melhorar a compreensão, a acessibilidade e a manutenção das aplicações.
-    
 3.  **Nomenclatura e convenções de escrita:** cada projeto passou por uma revisão na nomeação de variáveis, funções, classes, identificadores e demais elementos, buscando maior consistência e adequação às convenções de cada linguagem.
-    
 4.  **Correções e lógica:** as revisões também contemplaram a correção de bugs e o aprimoramento da lógica de implementação, de acordo com as necessidades de cada projeto. Essas mudanças fazem parte do escopo do repositório e buscam melhorar o funcionamento interno das aplicações sem alterar deliberadamente suas identidades visuais.
-    
 
 ## 4. Conclusão
 
