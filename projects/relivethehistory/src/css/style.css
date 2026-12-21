@@ -1,0 +1,275 @@
+@import url(./tokens.css);
+
+* {
+    margin: 0;
+    border: 0;
+    padding: 0;
+}
+
+html,
+body {
+    position: relative;
+    height: 100dvh;
+    width: 100dvw;
+    background-color: var(--color-bg-dark);
+    overflow: hidden;
+}
+
+main {
+    position: relative;
+    width: 100%;
+    height: 100dvh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: var(--color-bg-dark);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--color-border);
+    border-radius: 10px;
+    border: var(--color-bg-dark) 3px solid;
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: #ffffff;
+}
+
+::-webkit-scrollbar-button {
+    width: 20px;
+    height: 20px;
+}
+
+nav {
+    height: 100px;
+    font-family: var(--font-intro);
+    background-color: var(--color-bg-light);
+    color: var(--color-text-secondary);
+}
+
+nav > div {
+    max-width: 1320px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+nav .logo {
+    height: 100px;
+    overflow: hidden;
+    align-items: center;
+    display: flex;
+}
+
+nav .logo img {
+    width: 200px;
+}
+
+nav .links {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+nav .link {
+    transition: 0.3s;
+}
+
+nav .link.active {
+    color: var(--color-text);
+    font-size: 20px;
+}
+
+nav .link .underline {
+    display: block;
+    width: 0%;
+    height: 3px;
+    background-color: var(--color-text-secondary);
+    transition: 0.3s;
+}
+
+nav .link:hover {
+    color: var(--color-text);
+    font-size: 20px;
+    .underline {
+        width: 100%;
+        background-color: var(--color-text);
+    }
+}
+
+section {
+    margin: 10px;
+}
+.figuras {
+    justify-content: space-between;
+    display: flex;
+    margin: 10px;
+    flex-wrap: wrap;
+}
+
+.welcome {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+
+    width: 80%;
+    max-width: 720px;
+    padding: 24px;
+    border-radius: 24px;
+
+    color: var(--color-text);
+    background-color: color-mix(in srgb, var(--color-bg-dark) 47%, transparent);
+    backdrop-filter: blur(5px);
+    border: 2px solid var(--color-bg-light);
+
+    font-family: var(--font-leagues);
+    font-size: 20px;
+}
+
+.welcome .logo {
+    height: 300px;
+}
+
+.welcome .text {
+    flex: 1 1;
+    min-width: 320px;
+}
+
+.welcome p,
+.welcome .logo {
+    filter: drop-shadow(1px 1px 0px var(--color-backdrop));
+}
+
+.content {
+    position: absolute;
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 80%;
+    max-width: 1024px;
+    height: 70%;
+    padding: 24px;
+    border-radius: 24px;
+
+    color: var(--color-text);
+    background-color: color-mix(in srgb, var(--color-bg-dark) 47%, transparent);
+    backdrop-filter: blur(5px);
+    border: 2px solid var(--color-bg-light);
+
+    font-family: var(--font-glacial);
+    font-size: 20px;
+
+    overflow-y: auto;
+
+    h1,
+    h2,
+    p,
+    li {
+        filter: drop-shadow(1px 1px 0px var(--color-backdrop));
+    }
+
+    p,
+    li {
+        text-indent: 2em;
+        padding: 0 24px;
+    }
+
+    h2,
+    h3 {
+        text-align: center;
+        margin: 24px auto;
+    }
+}
+
+.content > div {
+    background-color: var(--color-bg-light);
+    padding: 24px 0;
+    border: 2px solid var(--color-border);
+    border-radius: 12px;
+    text-align: justify;
+}
+
+.content hr.line-border {
+    display: block;
+    height: 2px;
+    background-color: var(--color-border);
+}
+
+.content hr.spacing {
+    height: 24px;
+}
+
+.color-red {
+    color: var(--color-red);
+}
+
+.color-orange {
+    color: var(--color-orange);
+}
+
+.color-yellow {
+    color: var(--color-yellow);
+}
+
+.color-green {
+    color: var(--color-green);
+}
+
+.color-dark-green {
+    color: var(--color-dark-green);
+}
+
+.color-cyan {
+    color: var(--color-cyan);
+}
+
+.color-blue {
+    color: var(--color-blue);
+}
+
+.color-purple {
+    color: var(--color-purple);
+}
+
+.color-gray {
+    color: var(--color-gray);
+}
+
+.bg-yellow {
+    background-color: var(--color-yellow);
+}
+
+.bg-dark-green {
+    background-color: var(--color-dark-green);
+}
+
+.bg-blue {
+    background-color: var(--color-blue);
+}
+
+.bg-purple {
+    background-color: var(--color-purple);
+}
+
+.bg-gray {
+    background-color: var(--color-gray);
+}

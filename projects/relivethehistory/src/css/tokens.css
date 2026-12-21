@@ -1,0 +1,37 @@
+@font-face {
+    font-family: IntroRustBase;
+    src: url(../fonts/intro-rust-base.otf);
+}
+
+@font-face {
+    font-family: LeagueSpartanBold;
+    src: url(../fonts/league-spartan-bold.otf);
+}
+
+@font-face {
+    font-family: GlacialIndifferenceRegular;
+    src: url(../fonts/glacial-indifference-regular.otf);
+}
+
+:root {
+    --font-intro: IntroRustBase;
+    --font-leagues: LeagueSpartanBold;
+    --font-glacial: GlacialIndifferenceRegular;
+
+    --color-bg-dark: #212121;
+    --color-bg-light: #383838;
+    --color-backdrop: #000;
+    --color-border: #d3d3d3;
+    --color-text: #fff;
+    --color-text-secondary: #d3d3d3;
+
+    --color-red: #ff7070;
+    --color-orange: #ff9870;
+    --color-yellow: #ffd667;
+    --color-green: #64ff6c;
+    --color-dark-green: #00b786;
+    --color-cyan: #70ffc3;
+    --color-blue: #67cfff;
+    --color-purple: #c680ff;
+    --color-gray: #d2dbbb;
+}

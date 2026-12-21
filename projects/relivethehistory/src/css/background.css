@@ -1,0 +1,24 @@
+:host {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.rth-background {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.illustration {
+    opacity: 0.1;
+    height: 120px;
+    filter: saturate(0%);
+    -webkit-user-drag: none;
+    user-select: none;
+}
+
+.illustration:hover {
+    opacity: 0.5;
+}
