@@ -17,6 +17,27 @@ A nova estrutura foi organizada com foco na padronização e na separação dos 
 ```text
 relive-the-history/
 ├── assets/
+│   ├── fonts/
+│   │   ├── intro-rust-base.otf
+│   │   ├── league-spartan-bold.otf
+│   │   └── montserrat-alternates-bold.otf
+│   └── images/
+│       ├── background/background-01.png a background-09.png
+│       ├── branding/rth-logo.png
+│       ├── content/
+│       │   ├── 01-artists/card-001.png a card-017.png
+│       │   ├── 02-scientists/card-018.png a card-034.png
+│       │   ├── 03-leaders/card-035.png a card-051.png
+│       │   ├── 04-religious/card-052.png a card-068.png
+│       │   ├── 05-informatics/card-069.png a card-085.png
+│       │   ├── 06-supports/card-086.png a card-100.png
+│       │   ├── molde-01.png a molde-06.png
+│       │   └── rth-cara.png, rth-coroa.png, rth-diagrama.png
+│       └── icons/alternar.png
+├── components/
+│   ├── rth-background.js
+│   └── rth-card.js
+│   src/
 │   ├── css/
 │   │   ├── background.css
 │   │   ├── card.css
@@ -25,29 +46,9 @@ relive-the-history/
 │   │   ├── rules.css
 │   │   ├── style.css
 │   │   └── tokens.css
-│   ├── fonts/
-│   │   ├── intro-rust-base.otf
-│   │   ├── league-spartan-bold.otf
-│   │   └── montserrat-alternates-bold.otf
-│   ├── images/
-│   │   ├── background/background-01.png a background-09.png
-│   │   ├── branding/rth-logo.png
-│   │   ├── content/
-│   │   │   ├── 01-artists/card-001.png a card-017.png
-│   │   │   ├── 02-scientists/card-018.png a card-034.png
-│   │   │   ├── 03-leaders/card-035.png a card-051.png
-│   │   │   ├── 04-religious/card-052.png a card-068.png
-│   │   │   ├── 05-informatics/card-069.png a card-085.png
-│   │   │   ├── 06-supports/card-086.png a card-100.png
-│   │   │   ├── molde-01.png a molde-06.png
-│   │   │   └── rth-cara.png, rth-coroa.png, rth-diagrama.png
-│   │   └── icons/alternar.png
 │   └── js/
 │       ├── cards.js
 │       └── rules.js
-├── components/
-│   ├── rth-background.js
-│   └── rth-card.js
 ├── cards.html
 ├── home.html
 ├── index.html
