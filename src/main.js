@@ -1,8 +1,3 @@
-import { createIcons, Sun, Moon } from 'lucide';
+import { createIcons, icons } from 'lucide';
 
-createIcons({
-    icons: {
-        Sun,
-        Moon,
-    },
-});
+createIcons({ icons });
