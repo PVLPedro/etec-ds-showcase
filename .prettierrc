@@ -5,5 +5,7 @@
     "singleQuote": true,
     "trailingComma": "es5",
     "printWidth": 120,
-    "htmlWhitespaceSensitivity": "css"
+    "htmlWhitespaceSensitivity": "css",
+    "plugins": ["prettier-plugin-tailwindcss"],
+    "tailwindStylesheet": "./src/style.css"
 }
