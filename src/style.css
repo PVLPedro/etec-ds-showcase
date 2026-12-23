@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import 'tailwindcss';
+
+:root {
+    --color-primary-bg: hsl(94, 100%, 93%);
+    --color-primary-text: hsl(240, 5%, 5%);
+    --color-primary: hsl(228, 82%, 54%);
+    --color-secondary: hsl(52, 100%, 80%);
+    --color-shadow: hsl(240, 30%, 10%);
+}
+
+@theme {
+    --font-display: Roboto;
+
+    --color-primary-bg: var(--color-primary-bg);
+    --color-primary-bg-hover: hsl(from var(--color-primary-bg) h s calc(l + 20%));
+    --color-primary-bg-disabled: hsl(from var(--color-primary-bg) h calc(s - 50%) calc(l + 20%));
+
+    --color-primary-text: var(--color-primary-text);
+    --color-secondary-text: hsl(from var(--color-primary-text) h s calc(l + 10%));
+
+    --color-primary: var(--color-primary);
+    --color-primary-hover: hsl(from var(--color-primary) h s calc(l + 20%));
+    --color-primary-disabled: hsl(from var(--color-primary) h calc(s - 50%) calc(l + 20%));
+
+    --color-secondary: var(--color-secondary);
+    --color-secondary-hover: hsl(from var(--color-secondary) h s calc(l + 20%));
+    --color-secondary-disabled: hsl(from var(--color-secondary) h calc(s - 50%) calc(l + 20%));
+
+    --color-shadow: var(--color-shadow);
+}
+
+@utility bg-all-* {
+    --color: --value(--color-*, [color]);
+
+    background-color: var(--color);
+
+    &:hover {
+        background-color: color-mix(in oklab, --value(--color-*, [color]), white 20%);
+    }
+}
